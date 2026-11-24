@@ -5,22 +5,20 @@
 <table>
 <tbody>
 <tr>
-<th colspan="2">Perfil 1: Aluno </th>
+<th colspan="2">Perfil 1: Página de restaurante no instagram </th>
 </tr>
 <tr>
 <td width="150px"><b>Descrição</b></td>
 <td width="600px">
-Aluno do ensino superior, seja educação pública ou privada. 
+Restaurante em crescimento que está investindo em divulgação na internet 
 </td>
 </tr>
 <tr>
 <td><b>Necessidades</b></td>
 <td>
-1. Acesso fácil e rápido a conteúdos didáticos de qualidade, sem custo adicional à sua vida acadêmica; 
-2. Utilizar ambientes digitais em que esteja familiarizado; 
-3. Conteúdos apresentados em mídias diversificadas;
-4. Possibilidade de apoio de um monitor/tutor;
-5. Exercícios de fixação com resolução. 
+1. Encurtar links diretos para o WhatsApp e bios do Instagram mais organizadas; <br>
+2. Gera um QR Code escanear nas mesas, além de permitir trocar o arquivo ou plataforma do cardápio sem precisar reimprimir os adesivos; <br>
+3. Compartilhar endereços curtos e fáceis de digitar para formulários de reserva, listas de espera ou venda de ingressos para eventos especiais;<br>
 </td>
 </tr>
 </tbody>
@@ -29,7 +27,7 @@ Aluno do ensino superior, seja educação pública ou privada.
 <table>
 <tbody>
 <tr>
-<th colspan="2">Perfil 2: Ex-aluno </th>
+<th colspan="2">Perfil 2: Criador(a) de conteúdo </th>
 </tr>
 <tr>
 <td width="150px"><b>Descrição</b></td>
@@ -40,8 +38,10 @@ Ex-aluno do ensino superior.
 <tr>
 <td><b>Necessidades</b></td>
 <td>
-1. Entender as demandas dos alunos; 
-2. Ambiente educacional para orientar e entrar em contato com os alunos.
+	1. Encurtar URLs longas com parâmetros de rastreamento (UTMs) para caberem na bio do Instagram ou em posts com limite de caracteres.<br>
+	2. Personaliza o final do link (ex.: curto.link/ebook-gratis) para aumentar a confiança e a taxa de cliques.<br>
+	3. Acompanha métricas de acesso (quantidade de cliques, localização e horário) para medir o desempenho de cada postagem ou anúncio.<br>
+
 </td>
 </tr>
 </tbody>

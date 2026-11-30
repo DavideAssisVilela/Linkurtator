@@ -30,7 +30,7 @@ Para organização e distribuição das tarefas do projeto, a equipe está utili
   <li>Done: tarefas concluídas.</li>
  </ul>
 
-O quadro Kanban do grupo no GitHub está disponível no link [Projects](https://github.com/ICEI-PUC-Minas-PMV-ADS/ads-e1-exemplo-vida-de-estudante/blob/main/documentos/img/Kanbanvidaestudante.png) e é apresentado, no estado atual, na figura abaixo:
+O quadro Kanban do grupo no GitHub está disponível no link [Projects](https://github.com/users/DavideAssisVilela/projects/1/views/2?template_dialog_tab=featured&layout_template=table) e é apresentado, no estado atual, na figura abaixo:
 
 <figure> 
   <img src="https://github.com/ICEI-PUC-Minas-PMV-ADS/ads-e1-exemplo-vida-de-estudante/blob/main/documentos/img/Kanbanvidaestudante.png"
@@ -73,10 +73,10 @@ necessidades da nossa solução.
 
 | AMBIENTE | PLATAFORMA |LINK DE ACESSO                 |
 |--------------------|--------------------------------------------------------------------------------|----------------------------------------|
-|Repositório de código fonte | GitHub | https://github.com/ICEI-PUC-Minas-PMV-ADS/ads-e1-exemplo-vida-de-estudante/blob/main/codigo-fonte/README.md  |
-|Documentos do projeto  | GitHub | https://github.com/ICEI-PUC-Minas-PMV-ADS/ads-e1-exemplo-vida-de-estudante/blob/main/  |
-|Projeto de interface e wireframes | MarvelApp | https://marvelapp.com/prototype/i39bj37/screen/86143037 |
-|Gerenciamento do projeto  | GitHub | [https://github.com/ICEI-PUC-Minas-PMV-ADS/ads-e1-exemplo-vida-de-estudante/projects/2](https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2022-1-e1-proj-web-t3-vida-de-estudante/projects/2) |
+|Repositório de código fonte | GitHub |   |
+|Documentos do projeto  | GitHub |   |
+|Projeto de interface e wireframes | Figma | |
+|Gerenciamento do projeto  | GitHub |  |
 
 ### Estratégia de Organização de Codificação 
 

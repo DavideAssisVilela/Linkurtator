@@ -73,10 +73,10 @@ necessidades da nossa solução.
 
 | AMBIENTE | PLATAFORMA |LINK DE ACESSO                 |
 |--------------------|--------------------------------------------------------------------------------|----------------------------------------|
-|Repositório de código fonte | GitHub |   |
-|Documentos do projeto  | GitHub |   |
-|Projeto de interface e wireframes | Figma | |
-|Gerenciamento do projeto  | GitHub |  |
+|Repositório de código fonte | GitHub |  [https://github.com/DavideAssisVilela/Linkurtator](https://github.com/DavideAssisVilela/Linkurtator/tree/main/codigo-fonte) |
+|Documentos do projeto  | GitHub |  https://github.com/DavideAssisVilela/Linkurtator |
+|Projeto de interface e wireframes | FigCraft| |
+|Gerenciamento do projeto  | GitHub | https://github.com/users/DavideAssisVilela/projects/1 |
 
 ### Estratégia de Organização de Codificação 
 

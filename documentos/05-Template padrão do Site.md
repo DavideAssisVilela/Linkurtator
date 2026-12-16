@@ -12,19 +12,19 @@ As páginas terão como elementos padrões o menu de navegação, o header e o f
   
 O código utilizado para a construção dos elementos citados, incluindo a responsividade, pode ser consultado <a href="https://github.com/ICEI-PUC-Minas-PMV-ADS/ads-e1-exemplo-vida-de-estudante/tree/main/codigo-fonte">aqui</a>. As imagens e ícones utilizados no projeto estão disponíveis <a href="https://github.com/ICEI-PUC-Minas-PMV-ADS/ads-e1-exemplo-vida-de-estudante/tree/main/documentos/img">aqui</a>.
 
-<h3><b>Tela de visualização dos livros</b></h3>
-<p>Exibe informações sobre os livros, a imagem da capa e o contato do proprietário do livro.</p>
-<figure> 
-  <img src="https://user-images.githubusercontent.com/81182674/167680178-5869794e-1133-4dbd-aed9-31eef5c54d50.png">
-  <figcaption> Figura 1 - Tela de Livros
-</figure> 
+<h3><b>Tela de encurtação de links</b></h3>
+<p>Tela onde o link é colado para ser encurtado</p>
 
-<h3><b>Tela de visualização dos tutores e disciplinas</b></h3>
-<p>Exibe informações sobre os tutores/alunos, disciplinas e contato.</p>
-<figure> 
-  <img src="https://user-images.githubusercontent.com/81182674/167681053-7715d698-610b-4717-8eca-79484ca4f596.png">
+  <img width="971" height="459" alt="templatePadrao1" src="https://github.com/user-attachments/assets/0d75c8e8-172b-4663-b412-90c4979a2727" />
+  <figcaption> Figura 1 - Tela de encurtarção de links.
+
+
+<h3><b>Tela de criação de qr codes.</b></h3>
+<p>Tela onde o link é colado e o qr code é gerado a partir do link</p>
+<img width="742" height="435" alt="tamplatePadrao2" src="https://github.com/user-attachments/assets/eaa70605-28b9-496a-bd66-ba0e6bbd6220" />
+
   <figcaption>Figura 2 - Tela de Tutorias      
-</figure> 
+
 <hr>
   
 <p>Para a criação do logotipo do site foi utilizada a cor amarela, pois esta cor remete a aspectos do conhecimento e sabedoria (PATEL, 2021). A utilização da imagem de um marca-texto foi escolhida por ser algo presente no dia-a-dia dos estudantes.</p>

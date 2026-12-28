@@ -29,92 +29,42 @@ As telas do sistema apresentam uma estrutura comum que é apresentada na figura 
 </figure> 
 <hr>
 
-<h3><b>Tela - Home page</b></h3>
-<p>A tela de home page apresenta banners que remetem para as páginas de Livros, Tutorias e Cadastro, depoimentos de estudantes e uma breve descrição sobre o projeto. </p>
+<h3><b>Tela - Login e cadastro</b></h3>
+<p>A tela de login e cadastro em uma só tela. Poucos dados serão exigidos.</p>
   
-![homepage](https://user-images.githubusercontent.com/81182674/167677975-53f61b97-4979-441b-813c-036c3cd153bf.png)
+<img width="1020" height="578" alt="image" src="https://github.com/user-attachments/assets/f8603d91-c319-4c4c-a919-f8db73638ad7" />
+
 
 <figure> 
-  <figcaption>Figura 3 - Tela home page
+  <figcaption>Figura 3 - Tela de login e cadastro
 </figure> 
 <hr>
 
 
-<h3><b>Tela - Livros</b></h3>
-<p>A tela de Livros apresenta os livros disponíveis para troca, as informações sobre os livros e o contato do proprietário do livro.</p>
+<h3><b>Tela principal de encurtamento de links</b></h3>
+<p>A tela de encurtamento de links, onde os links serão encurtados.</p>
   
-![livros](https://user-images.githubusercontent.com/81182674/172237430-f4f8089c-dae3-499e-87b6-d344ae418de3.png)
+<img width="1020" height="578" alt="image" src="https://github.com/user-attachments/assets/cfe599f9-a010-4673-9e45-846273bfebdf" />
+
 
   
 <figure> 
-  <figcaption> Figura 4 - Tela de Livros
+  <figcaption> Figura 4 - Tela de encurtamento de links
 </figure> 
 <hr>
 
-<h3><b>Tela - Tutorias</b></h3>
-<p>A tela de Tutorias apresenta as informações sobre os tutores/alunos, disciplinas e informações para contato.</p>
+<h3><b>Tela de criação de QR codes</b></h3>
+<p>A tela de criação de QR codes</p>
 
 
-![tutoria (1)](https://user-images.githubusercontent.com/81182674/172237160-e63519ab-9058-44ec-999d-07385b5a93a4.png)
+<img width="1020" height="578" alt="image" src="https://github.com/user-attachments/assets/0d10bc3e-5553-406d-be87-9f325629cbf4" />
+
 
   
 <figure>  
-    <figcaption>Figura 5 - Tela de Tutorias      
+    <figcaption>Figura 5 - Tela de criação de QR codes      
 </figure> 
 <hr>
 
-<h3><b>Tela – Login</b></h3>
-<p>A tela de Login apresenta campos para a inserção do e-mail e da senha, e a funcionalidade de manter-se logado. </p>
-  
-  ![login](https://user-images.githubusercontent.com/81182674/167681381-ee88eeee-ffd8-428f-bfb2-67106c0d6046.png)
 
 
-<figure> 
-    <figcaption>Figura 6 - Tela de acesso à conta do usuário
-</figure>
-<hr>
-
-<h3><b>Tela – Cadastro</b></h3>
-<p>A tela de cadastro apresenta os seguintes campos para a inserção das informações pessoais do usuário: Nome Completo, E-mail, Telefone, Instituição de Ensino, Endereço, Senha e Confirmação de Senha.</p>
-  
-  ![cadastro](https://user-images.githubusercontent.com/81182674/167681719-694701df-5bd7-4615-9562-b106001e40db.png)
-
-
-<figure> 
-    <figcaption>Figura 7 - Tela de cadastro de usuários
-</figure>
-<hr> 
-  
-  <h3><b>Tela – Perfil</b></h3>
-<p>A tela de Perfil apresenta um menu lateral, que permite ter acesso às informações do usuário (que foram inseridas na Página de Cadastro), às telas de Cadastro de Livros e de Tutores, e à opção de "Logout".  </p>
-  
-![perfil](https://user-images.githubusercontent.com/81182674/172498681-6fd2d59e-00f8-45b8-b0f4-7e8676eba5a6.png)
-
-
-<figure> 
-    <figcaption>Figura 8 - Tela de Perfil
-</figure>
-<hr>
-
-  <h3><b>Tela – Cadastro de Livros</b></h3>
-<p>A tela de Cadastro de Livros apresenta os seguintes campos: Título, Imagem da capa, Resumo, Autor, Ano de publicação, Área de conhecimento, Estado de conservação, Nome do(a) proprietário(a) e Contato. Esta tela só pode ser acessada por usuários cadastrados, após realizarem o Login.   </p>
-  
-
-![livros (1)](https://user-images.githubusercontent.com/81182674/172500605-2d476435-9841-4c40-848c-016bea99ecdb.png)
-
-
-
-
-<figure> 
-    <figcaption>Figura 9 - Tela de Cadastro de Livros
-</figure>
- <hr>
-
-  <h3><b>Tela – Cadastro de Tutores</b></h3>
-<p>A tela de Cadastro de Tutores apresenta os seguintes campos: Foto, Nome, Instituição de ensino, Cidade, Disciplina e Contato. Esta tela só pode ser acessada por usuários cadastrados, após realizarem o Login. </p>
-  
-![tutores](https://user-images.githubusercontent.com/81182674/172501101-1222f7e8-a62e-44d7-8c37-0afbdab03f59.png)
-
-<figure> 
-    <figcaption>Figura 10 - Tela de Cadastro de Tutores
-</figure>
